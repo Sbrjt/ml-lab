@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+tensorflow
+scikit-plots
+tensorflow_datasets
+pydot
+ipykernel
+
+# pip install -r req.txt
